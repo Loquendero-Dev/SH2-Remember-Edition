@@ -62,7 +62,7 @@ Made by **Loquendero Dev**, an indie developer, as a tribute to one of the most 
 
 ## Highlights
 
-|  |  |
+| Feature | Why it matters |
 |---|---|
 | 🎮 **Native PS Vita port** | Built for the Vita hardware using Unity's native SDK. It is not a static recompilation. |
 | ⚡ **Stable 60 FPS** | 60 FPS in every area of the game in Performance mode, without exception and without overclocking. |
@@ -75,35 +75,20 @@ Made by **Loquendero Dev**, an indie developer, as a tribute to one of the most 
 
 ## Requirements
 
-<table>
-<tr>
-<th width="50%">🖥️ To convert</th>
-<th width="50%">🎮 To play</th>
-</tr>
-<tr valign="top">
-<td>
-
-| | |
+| 🖥️ To convert | |
 |---|---|
 | **Game** | *Silent Hill 2* for PC (2002), original copy ¹ |
 | **Hardware** | A computer to run the converter |
 | **System** | Windows 10 or 11 |
 | **Space** | 5 GB |
 
-</td>
-<td>
-
-| | |
+| 🎮 To play | |
 |---|---|
 | **Console** | PS Vita with homebrew ² |
 | **Installation** | VitaShell ³ |
 | **Memory card** | SD2Vita or an official Sony memory card |
 | **Space** | 3.5 GB |
 | **Overclocking** | Not needed |
-
-</td>
-</tr>
-</table>
 
 <sub>¹ The original version or the Enhanced Edition. For now only the PC version can be converted; PS2 discs are not compatible.<br>
 ² A PS Vita unlocked with HENkaku or Enso, able to install homebrew apps.<br>
@@ -353,9 +338,7 @@ When reporting a bug, it helps a lot to include the area of the game where it ha
 
 ## Credits
 
-**Silent Hill 2: Remember Edition**
-
-| | |
+| Silent Hill 2: Remember Edition | |
 |---|---|
 | **Project** | Loquendero Dev |
 | **Converter** | Made in Unity |
@@ -378,9 +361,7 @@ The new languages come from the language packs for *Silent Hill 2: Enhanced Edit
 
 The drawing in the control options is ["PSV Layout.svg"](https://commons.wikimedia.org/wiki/File:PSV_Layout.svg) by Tokyoship (Wikimedia Commons), licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 
-**Silent Hill 2 · 2001**
-
-| | |
+| Silent Hill 2 · 2001 | |
 |---|---|
 | **Development** | Team Silent (Konami) |
 | **Director** | Masashi Tsuboyama |

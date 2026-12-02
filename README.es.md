@@ -62,7 +62,7 @@ Hecho por **Loquendero Dev**, desarrollador indie, como un homenaje a uno de los
 
 ## Lo más destacado
 
-|  |  |
+| Característica | Detalle |
 |---|---|
 | 🎮 **Port nativo para PS Vita** | Hecho para el hardware de la Vita usando el SDK nativo de Unity. No es una recompilación estática. |
 | ⚡ **60 FPS estables** | 60 FPS en todas las zonas del juego en el modo Rendimiento, sin excepción y sin overclock. |
@@ -75,35 +75,20 @@ Hecho por **Loquendero Dev**, desarrollador indie, como un homenaje a uno de los
 
 ## Requisitos
 
-<table>
-<tr>
-<th width="50%">🖥️ Para convertir</th>
-<th width="50%">🎮 Para jugar</th>
-</tr>
-<tr valign="top">
-<td>
-
-| | |
+| 🖥️ Para convertir | |
 |---|---|
 | **Juego** | *Silent Hill 2* para PC (2002), copia original ¹ |
 | **Equipo** | Un computador para ejecutar el conversor |
 | **Sistema** | Windows 10 u 11 |
 | **Espacio** | 5 GB |
 
-</td>
-<td>
-
-| | |
+| 🎮 Para jugar | |
 |---|---|
 | **Consola** | PS Vita con homebrew ² |
 | **Instalación** | VitaShell ³ |
 | **Tarjeta de memoria** | SD2Vita o memoria oficial de Sony |
 | **Espacio** | 3,5 GB |
 | **Overclock** | No hace falta |
-
-</td>
-</tr>
-</table>
 
 <sub>¹ La versión original o la Enhanced Edition. Por ahora solo la versión de PC sirve para la conversión; los discos de PS2 no son compatibles.<br>
 ² Una PS Vita desbloqueada con HENkaku o Enso, capaz de instalar aplicaciones caseras.<br>
@@ -353,9 +338,7 @@ Al reportar un bug ayuda mucho indicar la zona del juego donde pasó, el modo gr
 
 ## Créditos
 
-**Silent Hill 2: Remember Edition**
-
-| | |
+| Silent Hill 2: Remember Edition | |
 |---|---|
 | **Proyecto** | Loquendero Dev |
 | **Conversor** | Hecho en Unity |
@@ -378,9 +361,7 @@ Los idiomas nuevos vienen de los paquetes de idioma de *Silent Hill 2: Enhanced 
 
 El dibujo de las opciones de control es [«PSV Layout.svg»](https://commons.wikimedia.org/wiki/File:PSV_Layout.svg), de Tokyoship (Wikimedia Commons), con licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.es).
 
-**Silent Hill 2 · 2001**
-
-| | |
+| Silent Hill 2 · 2001 | |
 |---|---|
 | **Desarrollo** | Team Silent (Konami) |
 | **Dirección** | Masashi Tsuboyama |
