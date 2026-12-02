@@ -1,5 +1,5 @@
 name: 🐞 Bug report / Reporte de bug
-description: Report a problem with Silent Hill 2 Remember Edition or the converter. / Reporta un problema del juego o del conversor.
+description: "Report a problem with Silent Hill 2: Remember Edition or the converter. / Reporta un problema del juego o del conversor."
 title: "[Bug] "
 labels: ["bug"]
 body:
