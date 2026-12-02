@@ -11,7 +11,7 @@ creado a partir de los datos de **tu propia copia original de PC** del juego.
 [![FPS](https://img.shields.io/badge/FPS-60-88c967?style=for-the-badge&labelColor=101c28)](#modos-gráficos)
 [![Resolución](https://img.shields.io/badge/resoluci%C3%B3n-960%C3%97544-395061?style=for-the-badge&labelColor=101c28)](#modos-gráficos)
 [![Idiomas](https://img.shields.io/badge/idiomas-12-395061?style=for-the-badge&labelColor=101c28)](#12-idiomas)
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-1.00-e4edf3?style=for-the-badge&labelColor=101c28)](#descarga)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-1.00-e4edf3?style=for-the-badge&labelColor=101c28)](https://github.com/Loquendero-Dev/SH2-Remember-Edition/releases/latest)
 
 **[⬇&nbsp; Descargar SH2:RE](https://www.mediafire.com/file/3fkonq51dhce4qw/SH2RE+Converter+1.00.zip/file)** &nbsp;·&nbsp;
 **[🌐&nbsp; Sitio oficial](https://loquenderodev.com/sh2remember/)** &nbsp;·&nbsp;
@@ -105,6 +105,8 @@ Hecho por **Loquendero Dev**, desarrollador indie, como un homenaje a uno de los
 </div>
 
 La descarga contiene **`SH2RE Converter.exe`**, un solo archivo con todo lo necesario. No requiere WinRAR, 7-Zip ni ningún otro programa: solo Windows 10 u 11.
+
+El conversor pesa demasiado para GitHub, así que se descarga desde el sitio oficial. En [Releases](https://github.com/Loquendero-Dev/SH2-Remember-Edition/releases) está **`SH2RE-Guide.exe`**, una guía pequeña (menos de 1 MB) que explica en 3 pasos lo que necesitas y te lleva a la página de descarga.
 
 > [!TIP]
 > El conversor busca versiones nuevas cada vez que lo abres y te avisa si hay una más reciente en el sitio web.
