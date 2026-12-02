@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🌐 Official website / Sitio oficial
+    url: https://loquenderodev.com/sh2remember/
+    about: Download, installation guide and FAQ. / Descarga, guía de instalación y preguntas frecuentes.
+  - name: 📧 Questions (email or Discord) / Dudas (correo o Discord)
+    url: https://github.com/Loquendero-Dev/SH2-Remember-Edition#contact--bug-reports
+    about: For questions that are not bugs. / Para dudas que no son bugs.

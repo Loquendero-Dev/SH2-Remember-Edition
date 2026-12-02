@@ -330,8 +330,9 @@ No. The port, that is, the converter made in Unity and the adaptation of the gam
 
 ## Contact & bug reports
 
-For any questions or bug reports, you can contact me by email or on Discord:
+For any questions or bug reports, you can contact me by email or on Discord, or open an issue here on GitHub:
 
+- 🐞 **Bug reports:** [open an issue](https://github.com/Loquendero-Dev/SH2-Remember-Edition/issues/new/choose)
 - 📧 **Email:** [loquenderodeveloper@gmail.com](mailto:loquenderodeveloper@gmail.com)
 - 💬 **Discord:** `loquenderodev`
 - 🌐 **Website:** [loquenderodev.com/sh2remember](https://loquenderodev.com/sh2remember/)

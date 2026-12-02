@@ -1,0 +1,63 @@
+name: 🐞 Bug report / Reporte de bug
+description: Report a problem with Silent Hill 2 Remember Edition or the converter. / Reporta un problema del juego o del conversor.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve **Silent Hill 2: Remember Edition**! You can write in English or Spanish.
+        ¡Gracias por ayudar a mejorar **Silent Hill 2: Remember Edition**! Puedes escribir en inglés o en español.
+
+        ⚠️ Do not upload or link game files. / No subas ni enlaces archivos del juego.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen? / ¿Dónde pasó?
+      options:
+        - In the game on PS Vita / En el juego en la PS Vita
+        - In the converter on PC / En el conversor en el PC
+        - Installing with VitaShell / Al instalar con VitaShell
+        - Other / Otro
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / ¿Qué pasó?
+      description: Describe the problem and what you expected to happen. / Describe el problema y lo que esperabas que pasara.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to reproduce it / Cómo repetirlo
+      description: The area of the game, the steps you followed, or the save point closest to the bug. / La zona del juego, los pasos que seguiste o el punto de guardado más cercano.
+      placeholder: |
+        1. Go to... / Ve a...
+        2. ...
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Graphics mode / Modo gráfico
+      options:
+        - Performance (60 FPS) / Rendimiento (60 FPS)
+        - Quality (30 FPS) / Calidad (30 FPS)
+        - Not in the game / No es del juego
+  - type: input
+    id: details
+    attributes:
+      label: Version and setup / Versión y equipo
+      description: SH2:RE version, game language, camera (third person or classic), PS Vita firmware and HENkaku/Enso. / Versión de SH2:RE, idioma del juego, cámara (tercera persona o clásica), firmware de la PS Vita y HENkaku/Enso.
+      placeholder: "1.00 · English · third person · 3.65 Enso"
+  - type: input
+    id: pc
+    attributes:
+      label: Your PC game / Tu juego de PC
+      description: Only for converter problems. / Solo para problemas del conversor.
+      placeholder: "Original 2002 / Enhanced Edition · Windows 11"
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots or video / Capturas o video
+      description: Drag images here or paste a video link. / Arrastra imágenes aquí o pega un enlace a un video.
